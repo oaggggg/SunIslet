@@ -1,26 +1,14 @@
-<div align="center">
-  <img src="assets/sunislet_tray.png" width="76" alt="SunIslet" />
-  <h1>SunIslet</h1>
-  <p>轻量级原生 Windows 11 桌面灵动岛</p>
-  <p>
-    <a href="https://github.com/oaggggg/SunIslet/releases/latest"><strong>下载最新版 v1.0.2</strong></a>
-    ·
-    <a href="https://github.com/oaggggg/SunIslet/issues">问题反馈</a>
-  </p>
-</div>
+# SunIslet（太阳屿）
 
-## 特性
+> 基于 **Tauri 2 + Rust + React + Vite** 构建的跨平台桌面交互岛。**闭源软件，保留所有权利。**
 
-- **原生轻量化**：纯 Rust + Direct2D / Windows Composition 渲染，低后台占用，开箱即用。
-- **消息与实况**：QQ / 微信 / 企业微信 / QQ 邮箱消息与验证码聚合，动态实时天气、公农历日历与专注倒计时。
-- **音乐与歌词**：实时播放控制与精准同步歌词，支持卡片布局自由切换。
-- **AI 额度与伴随**：支持 DeepSeek / Claude / ChatGPT / Gemini 额度卡片与本地 Token 热力图，内置低消耗 AI 驱动。
-- **外观与交互**：重制「极曜黑」与「晶透毛玻璃」外观，多款流光外观与配色、四色呼吸灯与果冻弹性交互。
+- **最新版本**：v1.1.1（支持 Windows 10 / Windows 11 64 位）
+- **下载地址**：[GitHub Releases](https://github.com/oaggggg/SunIslet/releases) · [Gitee Releases](https://gitee.com/oaggggg/SunIslet/releases)
+- **问题反馈**：`oaggggg@qq.com`
 
-## 下载安装
+## 核心特性
 
-前往 [Releases](https://github.com/oaggggg/SunIslet/releases/latest) 下载 `SunIslet-1.0.2-windows-x64-setup.exe`，双击安装即可使用（支持 Windows 11 x64）。
-
-## 许可协议
-
-[GPL-3.0-or-later](LICENSE-GPL-3.0)
+- **外观与动效**：黑 / 白 / 毛玻璃三款外观、多款流光光效、小太阳团子动态表情与流畅展开收起动效。
+- **消息与邮箱**：QQ / 微信桌面通知、QQ 邮箱与 Gmail 长连接极速推送及验证码一键复制。
+- **音乐与天气日历**：网易云音乐三行歌词与进度条拖动、动态可视化天气及农历节气日历。
+- **效率与 AI**：剪贴板历史、浮坞拖入岛、四色敏感权限灯、Gemini 配额与 DeepSeek 自动同步余额及全年 52 周 Token 热力图。
