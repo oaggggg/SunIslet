@@ -1,41 +1,23 @@
 # SunIslet（太阳屿）
 
-> 基于 **Tauri 2 + Rust + React + Vite** 构建的跨平台桌面交互岛。**闭源软件，保留所有权利。**
+> 基于 **Tauri 2 + Rust + React + Vite** 构建的 Windows 桌面灵动交互岛。**闭源软件，保留所有权利。**
 
-- **最新版本**：v1.1.2 Beta（支持 Windows 10 / Windows 11 64 位）
-- **下载地址**：[GitHub Releases](https://github.com/oaggggg/SunIslet/releases) · [Gitee Releases](https://gitee.com/oaggggg/SunIslet/releases)
+- **最新版本**：v1.1.3 Beta（Windows 10 / Windows 11 64 位）· [代码仓库](https://github.com/oaggggg/SunIsletCode)
+- **版本下载**：[GitHub Releases](https://github.com/oaggggg/SunIslet/releases) · [Gitee Releases](https://gitee.com/oaggggg/SunIslet/releases)
 - **问题反馈**：`oaggggg@qq.com`
 
-## 更新日志
+## 核心功能
 
-### v1.1.2 Beta (2026-11-30)
-- 重写歌词同步时钟，修复进度回跳与歌词忽快忽慢
-- 日历改为 Windows 风格：滚轮逐行翻动、按月翻页带滑动动画
-- 天气接入系统定位，新增逐小时预报与副岛实况
+- **岛宠与外观**：岛宠小猫咪（4 种花色与自定义昵称）、黑 / 白 / 毛玻璃外观、流光光效与悬浮/条形贴顶模式。
+- **通知与通信**：QQ / 微信消息与语音视频通话上岛、QQ 邮箱与 Gmail 监听及验证码一键复制。
+- **音乐与天气日历**：网易云音乐三行歌词与进度拖动、动态天气与逐小时/5 日预报、农历节气日历。
+- **AI 与效率**：Antigravity 授权实时同步 Gemini 及 Claude / GPT 限额、Token 热力图、剪贴板历史（含图片）与文件浮坞。
+- **系统集成**：音量/亮度/电池/蓝牙/热点上岛、四色隐私指示灯、全局快捷键与 GitHub / Gitee 双源智能更新。
 
-### v1.1.1 (2026-11-29)
-- 全新 Tauri 2 跨平台架构，支持黑 / 白 / 毛玻璃三款外观、小太阳团子动态表情与流畅展开收起动效
-- 升级网易云音乐三行歌词与进度条拖动、动态可视化天气及农历节气日历
-- 新增全年 52 周 AI Token 热力图、DeepSeek 自动余额同步、QQ 邮箱 / Gmail 长连接极速验证码推送、浮坞拖入岛、剪贴板历史与双源智能更新
+## 本地开发与打包
 
-### v1.0.2
-- 重制「极曜黑」与「晶透毛玻璃」外观，全岛文字清晰度大幅提升
-- 新增「AI额度」面板（DeepSeek 余额与订阅卡片切换、12 周 Token 热力图）与四步新手引导
-- 修复音乐暂停续播、歌词同步偏差及误触上岛问题，精简安装程序
-
-### v1.0.1 (2026-11-25)
-- 正式发布 Windows 安装程序，一键覆盖升级、干净卸载
-- 太阳雨整体 UI 配色，100% 岛内原生设置零弹窗
-- 省市级真实天气关怀提示、四色呼吸灯与深度性能优化
-
-### v1.0.0 (2026-11-25)
-- 首个正式版：纯原生 Rust + Direct2D 桌面壳，AI 智能驱动动态表情
-- 全生态消息通知与验证码一键复制即焚，SMTC 全局媒体实况与实时歌词副岛
-- 系统 HUD 深度接管、农历节假日历与双向拖拽暂存
-
-## 核心特性
-
-- **外观与动效**：黑 / 白 / 毛玻璃三款外观、多款流光光效、小太阳团子动态表情与流畅展开收起动效。
-- **消息与邮箱**：QQ / 微信桌面通知、QQ 邮箱与 Gmail 长连接极速推送及验证码一键复制。
-- **音乐与天气日历**：网易云音乐三行歌词与进度条拖动、动态可视化天气及农历节气日历。
-- **效率与 AI**：剪贴板历史、浮坞拖入岛、四色敏感权限灯、Gemini 配额与 DeepSeek 自动同步余额及全年 52 周 Token 热力图。
+```bash
+pnpm install
+pnpm tauri dev
+pnpm tauri build --bundles nsis
+```
